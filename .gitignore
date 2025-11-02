@@ -1,0 +1,15 @@
+node_modules/
+dist/
+coverage/
+
+.env
+.env.*
+
+# Vite cache
+.vite/
+
+# Logs
+logs/
+*.log
+
+
